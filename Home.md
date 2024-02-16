@@ -5,7 +5,7 @@
   
 ## Photo
 - get all [disini](Get-All-Photo)
-- get one
+- get one [disini](Get-One-Photo)
 - create photo
 - update photo
 - delete photo
